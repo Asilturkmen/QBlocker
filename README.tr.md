@@ -1,21 +1,8 @@
 <p align="center">
-  <img src="docs/icon.png" width="128" alt="QBlocker simgesi: üzerinde yasak işareti gibi çizilmiş bir Q olan klavye tuşu">
-</p>
-
-<h1 align="center">QBlocker</h1>
-
-<p align="center">
-  Mac'te yanlışlıkla ⌘Q'ya basınca uygulamaların kapanmasını önler.<br>
-  Küçük bir menü çubuğu uygulaması; sürücü kurmaz, internete bağlanmaz.
-</p>
-
-<p align="center">
-  <a href="README.md">English</a> · <b>Türkçe</b>
-</p>
-
-<p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/lisans-MIT-blue.svg" alt="MIT lisansı"></a>
-  <img src="https://img.shields.io/badge/macOS-14%2B-black?logo=apple" alt="macOS 14 ve üstü">
+  <picture>
+    <source media="(max-width: 600px)" srcset="docs/hero-mobile.tr.svg">
+    <img src="docs/hero.tr.svg" width="100%" alt="QBlocker, Mac için küçük bir menü çubuğu uygulaması. ⌘Q'ya bastın. Hiçbir şey olmadı. Kırmızı bir klavyede, Tab ile W arasındaki beyaz Q tuşu yasak işareti gibi çizilmiş.">
+  </picture>
 </p>
 
 <p align="center">
@@ -24,19 +11,12 @@
   <a href="https://buymeacoffee.com/turkmenasil"><img src="docs/buy-me-a-coffee.png" height="44" alt="Buy me a coffee"></a>
 </p>
 
-<br>
-
-Q, klavyede Tab ile W'nin tam arasında. ⌘Tab ya da ⌘W'ye basarken parmağın kayarsa açık uygulama
-kapanır. QBlocker açıkken ⌘Q hiçbir şey yapmaz.
-
 <p align="center">
-  <img src="docs/menu.tr.png" width="199" alt="QBlocker menüsü: ⌘Q Engeli, 1 Saniye Basılı Tutunca Kapat, Girişte Aç, Çık">
+  <a href="README.md">English</a> · <b>Türkçe</b>
 </p>
 
-- **Her uygulamada çalışır:** tam ekranda, Mission Control'de ve parola alanlarında da.
-- **Bilerek kapatmak istersen:** *1 Saniye Basılı Tutunca Kapat*'ı aç; kısa basış yine engellenir.
-- **⌘Tab penceresinde de engeller:** bunun için Erişilebilirlik izni gerekir, vermek zorunda değilsin.
-- **Başka kısayollara dokunmaz:** ⇧⌘Q (oturumu kapat), ⌃⌘Q (ekranı kilitle) ve ⌥⌘Q olduğu gibi çalışır.
+Q, klavyede Tab ile W'nin tam arasında. ⌘Tab ya da ⌘W'ye basarken parmağın kayarsa açık uygulama
+kapanır. **QBlocker açıkken ⌘Q hiçbir şey yapmaz.** Sürücü kurmaz, internete bağlanmaz.
 
 ## Kurulum
 
@@ -48,13 +28,26 @@ cd QBlocker
 Tools/install.sh
 ```
 
-Betik uygulamayı derler, imzalar, `/Applications`'a kurar ve başlatır. QBlocker bundan sonra Mac
-açılınca kendiliğinden açılır; menüden kapatabilirsin.
+Betik uygulamayı derler, imzalar, `/Applications`'a kurar ve başlatır. QBlocker bundan sonra Mac'te
+oturum açınca kendiliğinden açılır. Gerisi menüsünde:
 
-Güncellemek için `git pull` yapıp betiği yeniden çalıştır. Apple geliştirici sertifikan yoksa her
-güncellemeden sonra Erişilebilirlik iznini yeniden vermen gerekir.
+<p align="center">
+  <img src="docs/menu.tr.png" width="420" alt="Menü çubuğundaki Q simgesinden açılan QBlocker menüsü: ⌘Q Engeli, 1 Saniye Basılı Tutunca Kapat, Girişte Aç, Çık">
+</p>
 
-macOS 27'de, Apple silikonlu bir Mac'te geliştirildi ve denendi.
+Arada bir klavyeyle kapatmak istersen *1 Saniye Basılı Tutunca Kapat*'ı aç. Kısa basış yine engellenir.
+
+## Hangi kısayol ne yapar
+
+| Bastığın | QBlocker açıkken |
+|---|---|
+| ⌘Q | Hiçbir şey olmaz. Tam ekranda, Mission Control'de ve parola alanlarında da |
+| ⌘Tab penceresinde Q | Erişilebilirlik izni verirsen hiçbir şey olmaz |
+| fn+⌘Q | Erişilebilirlik izni verirsen hiçbir şey olmaz |
+| ⇧⌘Q, ⌃⌘Q, ⌥⌘Q | Her zamanki gibi çalışır |
+
+**Bilinen sınır:** Bir parola alanı seçiliyken macOS tuşları uygulamalardan gizler. O sırada ⌘Tab
+penceresini açıp Q'ya basarsan seçili uygulama yine kapanır.
 
 ## Nasıl çalışır
 
@@ -64,16 +57,18 @@ macOS 27'de, Apple silikonlu bir Mac'te geliştirildi ve denendi.
    Erişilebilirlik izni verirsen bu basışları bir event tap durdurur. Yalnız tuşun ⌘Q olup olmadığına
    bakar, hiçbir şey kaydetmez.
 
-**Bilinen sınır:** Bir parola alanı seçiliyken macOS tuşları uygulamalardan gizler. O sırada ⌘Tab
-penceresini açıp Q'ya basarsan seçili uygulama yine kapanır.
+macOS 27'de, Apple silikonlu bir Mac'te geliştirildi ve denendi.
 
-## Kaldırma
+## Güncelleme ve kaldırma
 
-Menüden **Çık**'ı seç ve `/Applications/QBlocker.app`'i çöpe at.
+Güncellemek için `QBlocker` klasöründe `git pull` yap, sonra `Tools/install.sh`'i yeniden çalıştır. Apple
+geliştirici sertifikan yoksa her güncellemeden sonra Erişilebilirlik iznini yeniden vermen gerekir.
 
-## Geliştirici
+Kaldırmak için menüden **Çık**'ı seç ve `/Applications/QBlocker.app`'i çöpe at.
 
-**[Asil Türkmen](https://asilturkmen.com)** tarafından geliştirildi. Diğer projelerim
+## Kim yapıyor
+
+**[Asil Türkmen](https://asilturkmen.com)**. Diğer projelerim
 [asilturkmen.com/projects](https://asilturkmen.com/projects) adresinde. İşine yaradıysa bana
 [bir kahve ısmarlayabilirsin](https://buymeacoffee.com/turkmenasil).
 
