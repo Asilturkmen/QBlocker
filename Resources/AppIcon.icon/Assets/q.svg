@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1024" height="1024" viewBox="0 0 1024 1024">
+  <!-- A Q that is also a "prohibited" sign: the slash crosses the ring and sticks out as the tail. -->
+  <defs><linearGradient id="g" gradientUnits="userSpaceOnUse" x1="0" y1="240" x2="0" y2="706"><stop offset="0" stop-color="#FF5A48"/><stop offset="1" stop-color="#D61B3A"/></linearGradient></defs>
+  <g fill="none" stroke="url(#g)" stroke-width="68" stroke-linecap="round">
+    <circle cx="495" cy="460" r="186"/>
+    <path d="M363.5 328.5L705.7 670.7"/>
+  </g>
+</svg>

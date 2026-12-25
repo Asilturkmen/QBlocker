@@ -1,0 +1,14 @@
+"Block ⌘Q" = "⌘Q Engeli";
+"Also Block in ⌘Tab…" = "⌘Tab’da da Engelle…";
+"Hold for 1 Second to Quit" = "1 Saniye Basılı Tutunca Kapat";
+"Open at Login" = "Girişte Aç";
+"Quit QBlocker" = "Çık";
+
+"Also block Q in the ⌘Tab switcher?" = "⌘Tab penceresinde de engellensin mi?";
+"⌘Q is already blocked. But while the ⌘Tab switcher is open, pressing Q still quits the selected app. Blocking that too needs the Accessibility permission: turn on QBlocker in the list that opens." = "⌘Q zaten engelli. Ancak ⌘Tab penceresi açıkken Q’ya basmak seçili uygulamayı yine kapatır. Bunu da engellemek için Erişilebilirlik izni gerekir: açılacak listede QBlocker’ı aç.";
+"Continue" = "Devam";
+"Not Now" = "Şimdi Değil";
+
+"Couldn’t block ⌘Q" = "⌘Q engellenemedi";
+"Another app may be using the ⌘Q shortcut (error %d)." = "Başka bir uygulama ⌘Q kısayolunu kullanıyor olabilir (hata %d).";
+"Couldn’t change the login setting" = "Girişte açma ayarı değiştirilemedi";

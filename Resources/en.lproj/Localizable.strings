@@ -1,0 +1,14 @@
+"Block ⌘Q" = "Block ⌘Q";
+"Also Block in ⌘Tab…" = "Also Block in ⌘Tab…";
+"Hold for 1 Second to Quit" = "Hold for 1 Second to Quit";
+"Open at Login" = "Open at Login";
+"Quit QBlocker" = "Quit QBlocker";
+
+"Also block Q in the ⌘Tab switcher?" = "Also block Q in the ⌘Tab switcher?";
+"⌘Q is already blocked. But while the ⌘Tab switcher is open, pressing Q still quits the selected app. Blocking that too needs the Accessibility permission: turn on QBlocker in the list that opens." = "⌘Q is already blocked. But while the ⌘Tab switcher is open, pressing Q still quits the selected app. Blocking that too needs the Accessibility permission: turn on QBlocker in the list that opens.";
+"Continue" = "Continue";
+"Not Now" = "Not Now";
+
+"Couldn’t block ⌘Q" = "Couldn’t block ⌘Q";
+"Another app may be using the ⌘Q shortcut (error %d)." = "Another app may be using the ⌘Q shortcut (error %d).";
+"Couldn’t change the login setting" = "Couldn’t change the login setting";
